@@ -1,1 +1,1 @@
-[packtpub.com](https://packtpub.com) [github-essentials](https://github.com/ekeeton/github-essentials)
+[packtpub.com](https://packtpub.com)     [github-essentials](https://github.com/ekeeton/github-essentials)
